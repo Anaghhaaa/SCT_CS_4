@@ -1,0 +1,2 @@
+abcd 1234 task code 
+ <Key.esc>  <Key.cmd>  <Key.shift> S <Key.cmd>  <Key.shift> S <Key.esc> 
